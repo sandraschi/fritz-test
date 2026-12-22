@@ -11,3 +11,4 @@ mcpb/src/
 # editor and agent backup files
 *.bak-*
 *.bak_*
+*.log
